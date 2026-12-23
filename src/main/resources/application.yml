@@ -4,7 +4,8 @@ quarkus:
     version: 1.0.0
   log:
     console:
-      json: false  
+      json:
+        enabled: false
   swagger-ui:
     always-include: true
   security:
