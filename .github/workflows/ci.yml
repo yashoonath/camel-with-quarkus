@@ -20,11 +20,11 @@ jobs:
           ref: badges
           path: badges
 
-      - name: Set up JDK 17
+      - name: Set up JDK 25
         uses: actions/setup-java@v6.3.0
         with:
           distribution: 'temurin'
-          java-version: 21
+          java-version: 25
       - name: Build
         #run: ./mvnw package -Pnative -Dquarkus.native.container-build=true
         run: mvn clean install -Pcoverage
